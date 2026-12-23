@@ -1,0 +1,12 @@
+# Recorded Colab analysis environment (CUDA build suffixes depend on platform).
+# Prefer preinstalled Colab torch/torchvision; install matched versions only if necessary.
+# Recorded versions: torch 2.14.1+cu130, torchvision 0.29.1+cu130.
+torch
+torchvision
+numpy
+pandas
+Pillow
+matplotlib
+ipython
+# Historical generative attempts only (not needed for reproduction):
+# diffusers==0.43.0 (recorded in later retry logs), transformers, accelerate, safetensors

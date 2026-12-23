@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.cache/
+*.pth
+*.safetensors
+annotations/
+controlled_hallucinations/
+controlled_hallucinations.zip
+stage2_final_results/
+stage2_final_results.zip

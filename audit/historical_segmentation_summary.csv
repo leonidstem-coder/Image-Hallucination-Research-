@@ -1,0 +1,61 @@
+image_id,hallucination,image_type,object,detected_count,object_pixels,total_pixels,coverage_percent
+399764,Anatomical,Original,person,4,9945,21720,45.79
+399764,Anatomical,Original,cow,1,5428,21720,24.99
+399764,Anatomical,Original,ALL_DETECTED,7,13980,21720,64.36
+399764,Anatomical,Edited,person,3,9064,21720,41.73
+399764,Anatomical,Edited,cow,2,1853,21720,8.53
+399764,Anatomical,Edited,ALL_DETECTED,6,10820,21720,49.82
+6771,Anatomical,Original,person,10,143875,252560,56.97
+6771,Anatomical,Original,cell phone,3,728,252560,0.29
+6771,Anatomical,Original,ALL_DETECTED,14,144038,252560,57.03
+6771,Anatomical,Edited,person,4,141012,252560,55.83
+6771,Anatomical,Edited,cell phone,4,4309,252560,1.71
+6771,Anatomical,Edited,ALL_DETECTED,8,143181,252560,56.69
+100624,Anatomical,Original,person,5,16756,49504,33.85
+100624,Anatomical,Original,cell phone,1,191,49504,0.39
+100624,Anatomical,Original,ALL_DETECTED,8,17423,49504,35.2
+100624,Anatomical,Edited,person,9,22192,49504,44.83
+100624,Anatomical,Edited,cell phone,4,1155,49504,2.33
+100624,Anatomical,Edited,ALL_DETECTED,13,22380,49504,45.21
+557916,Anatomical,Original,person,1,11396,49686,22.94
+557916,Anatomical,Original,bed,2,28383,49686,57.12
+557916,Anatomical,Original,teddy bear,1,888,49686,1.79
+557916,Anatomical,Original,ALL_DETECTED,5,39478,49686,79.45
+557916,Anatomical,Edited,person,3,14839,49686,29.87
+557916,Anatomical,Edited,bed,0,0,49686,0.0
+557916,Anatomical,Edited,teddy bear,0,0,49686,0.0
+557916,Anatomical,Edited,ALL_DETECTED,4,18294,49686,36.82
+383386,Numerical,Original,teddy bear,3,20416,43802,46.61
+383386,Numerical,Original,ALL_DETECTED,3,20416,43802,46.61
+383386,Numerical,Edited,teddy bear,5,19218,43802,43.87
+383386,Numerical,Edited,ALL_DETECTED,5,19218,43802,43.87
+28809,Numerical,Original,banana,6,14246,32580,43.73
+28809,Numerical,Original,ALL_DETECTED,6,14246,32580,43.73
+28809,Numerical,Edited,banana,9,13520,32580,41.5
+28809,Numerical,Edited,ALL_DETECTED,9,13520,32580,41.5
+78404,Numerical,Original,person,4,9821,47060,20.87
+78404,Numerical,Original,bench,2,6022,47060,12.8
+78404,Numerical,Original,ALL_DETECTED,7,16769,47060,35.63
+78404,Numerical,Edited,person,9,21083,47060,44.8
+78404,Numerical,Edited,bench,1,1032,47060,2.19
+78404,Numerical,Edited,ALL_DETECTED,10,22115,47060,46.99
+431140,Spatial,Original,toilet,3,9117,43802,20.81
+431140,Spatial,Original,sink,1,12783,43802,29.18
+431140,Spatial,Original,ALL_DETECTED,4,21900,43802,50.0
+431140,Spatial,Edited,toilet,4,8646,43802,19.74
+431140,Spatial,Edited,sink,1,12022,43802,27.45
+431140,Spatial,Edited,ALL_DETECTED,5,20668,43802,47.19
+15079,Spatial,Original,sandwich,2,18122,49594,36.54
+15079,Spatial,Original,knife,0,0,49594,0.0
+15079,Spatial,Original,ALL_DETECTED,2,18122,49594,36.54
+15079,Spatial,Edited,sandwich,0,0,49594,0.0
+15079,Spatial,Edited,knife,2,2787,49594,5.62
+15079,Spatial,Edited,ALL_DETECTED,2,2787,49594,5.62
+365387,Spatial,Original,toilet,0,0,49594,0.0
+365387,Spatial,Original,sink,0,0,49594,0.0
+365387,Spatial,Original,bed,0,0,49594,0.0
+365387,Spatial,Original,ALL_DETECTED,2,10284,49594,20.74
+365387,Spatial,Edited,toilet,0,0,49594,0.0
+365387,Spatial,Edited,sink,0,0,49594,0.0
+365387,Spatial,Edited,bed,2,15380,49594,31.01
+365387,Spatial,Edited,ALL_DETECTED,4,19062,49594,38.44

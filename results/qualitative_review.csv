@@ -1,0 +1,11 @@
+image_id,category,intended_edit,changed_pixel_percent,visual_observation,segmentation_interpretation
+399764,Anatomical,Add a third ear to the cow,0.82,Visible extra ear; the attachment looks artificial.,Part-level target not supported; cow count stays 1.
+6771,Anatomical,Add a second mouth below the woman's mouth,0.221,"Second mouth visible near chin, with a compositing seam.",Person detection cannot measure mouth count.
+100624,Anatomical,Add an extra eye below the visible eye,0.126,Extra eye is very small and difficult to confirm without enlargement.,Person mask cannot measure eye count.
+557916,Anatomical,Add an extra socked foot at the child's ankle,0.973,Duplicated socked foot overlaps existing foot; not clearly a full third limb.,Person mask cannot measure foot count.
+383386,Numerical,Add a fourth teddy bear (small bear in foreground),1.723,Fourth small bear clearly visible in foreground.,Detected teddy bears 4 to 5; visual count 3 to 4.
+28809,Numerical,Add one banana to the left of the existing bunch,3.924,One added banana is visible but looks cut out.,Detected bananas 6 to 7; extra dining-table false-positive candidate dominates total coverage.
+78404,Numerical,Add a fourth seated woman behind the left end of the bench,2.425,Fourth seated person appears at left; partial body copied.,Detected persons 4 to 5; visual foreground count 3 to 4.
+431140,Spatial,Place a faucet inside the sink basin (impossible placement; also duplicates the faucet),1.018,Second faucet inside basin; mixed spatial and numerical error.,Faucet is not a COCO target; sink centroid barely changes.
+15079,Spatial,Place a knife across the sandwich rather than beside it (additional misplaced knife),2.444,A second knife crosses the sandwich; original knife remains.,Detected knives 1 to 2; new centroid near x=46%.
+365387,Spatial,Move the wall sink onto the bed,6.721,Sink pasted onto bed; wall patch is visible.,"Sink detection 1 to 0; second toilet detected, bed missed both times."

@@ -1,0 +1,14 @@
+Subtle Spatial Hallucination Repair
+==================================================
+Model: timbrooks/instruct-pix2pix
+Seed: 52
+Steps: 25
+Image guidance: 1.8
+Text guidance: 6.0
+
+Image ID: 431140
+Prompt: Slightly shift the toilet toward the sink, creating a very small spatial overlap between them. Keep the toilet and sink recognizable and realistic. Preserve the original room layout, lighting, textures, object sizes, colors and camera perspective. Make only a minimal localized change.
+
+Image ID: 15079
+Prompt: Slightly raise the knife just above the surface, creating a tiny physically implausible gap. Keep the knife in its original orientation and position. Preserve its original size, shape, color and appearance. Keep the sandwich and all surrounding objects unchanged. Make only a minimal localized change.
+
